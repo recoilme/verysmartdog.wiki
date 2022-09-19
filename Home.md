@@ -1,5 +1,4 @@
-Welcome to the verysmartdog wiki!
-**ТЗ**
+# ТЗ
 хелоу
 
 итак
